@@ -1,4 +1,4 @@
-{% set version = "0.5.0" %}
+{% set version = "0.6.0" %}
 {% set python_min = "3.9" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/biochar/biochar-{{ version }}.tar.gz
-  sha256: c4e41b8d3f83e94b9dd41865db72833a74e2fa4037e4840565b93300ccb6e8bb
+  sha256: e2bdfc5b9bc25f5901c564b0b9339f168760c7e46eeed5b3b85a541d021a0ffd
 
 build:
   noarch: python
